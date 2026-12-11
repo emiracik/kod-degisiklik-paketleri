@@ -1,0 +1,14 @@
+{
+  "name": "kod-paketleri",
+  "owner": {
+    "name": "emiracik"
+  },
+  "plugins": [
+    {
+      "name": "kod-degisiklik-paketleri",
+      "source": "./plugins/kod-degisiklik-paketleri",
+      "description": "Projeye dokunmadan kod değişikliklerini paket olarak hazırlar ve Kod Değişiklik Paketleri uygulamasında gösterir."
+    }
+  ],
+  "description": "Projeye dokunmadan kod değişikliklerini paket olarak hazırlayan Claude eklentisi."
+}

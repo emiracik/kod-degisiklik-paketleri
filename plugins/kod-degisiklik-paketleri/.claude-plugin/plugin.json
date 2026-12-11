@@ -1,0 +1,18 @@
+{
+  "name": "kod-degisiklik-paketleri",
+  "version": "1.2.0",
+  "description": "Projeye dokunmadan kod değişikliklerini paket olarak hazırlar; Kod Değişiklik Paketleri uygulamasında fark, değişiklik geçmişi ve uygulandı/uygulanmadı etiketleriyle gösterir, isteğe bağlı olarak yerel bir test aracıyla test eder.",
+  "author": {
+    "name": "emiracik"
+  },
+  "keywords": [
+    "kod",
+    "diff",
+    "önizleme",
+    "paket",
+    "web test"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/emiracik/kod-degisiklik-paketleri",
+  "repository": "https://github.com/emiracik/kod-degisiklik-paketleri"
+}

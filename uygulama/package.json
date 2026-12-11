@@ -1,0 +1,49 @@
+{
+  "name": "kod-paketleri",
+  "productName": "Kod Degisiklik Paketleri",
+  "version": "1.2.0",
+  "description": "Kod degisiklik paketleri ve Web Test sonuclari",
+  "main": "main.js",
+  "author": "emiracik",
+  "license": "UNLICENSED",
+  "build": {
+    "appId": "com.emiracik.kodpaketleri",
+    "productName": "Kod Degisiklik Paketleri",
+    "files": [
+      "main.js",
+      "index.html",
+      "icon.ico",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "KodPaketleri-Kurulum.exe",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Kod Degisiklik Paketleri",
+      "runAfterFinish": true,
+      "installerIcon": "icon.ico",
+      "uninstallerIcon": "icon.ico"
+    }
+  },
+  "dependencies": {
+    "diff": "^5.2.2"
+  },
+  "devDependencies": {
+    "electron": "^45.6.2",
+    "electron-builder": "^26.18.0"
+  }
+}
